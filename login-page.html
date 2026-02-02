@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-white min-h-screen flex items-center justify-center p-4 md:p-8"
+  >
+    <!-- Container Utama Sesuai Tata Letak -->
+    <div
+      class="flex flex-col md:flex-row items-center md:items-start gap-8 max-w-4xl"
+    >
+      <!-- Bagian Kiri (Gambar & Teks) -->
+      <div class="w-full md:w-[40%] relative">
+        <!-- Ganti dengan path gambar lokal Anda -->
+        <img
+          src="img/d96e2973096d6af1fb57146a881561b50980dfe6.jpg"
+          alt="Learning Background"
+          class="w-full h-auto rounded-none object-cover shadow-sm"
+        />
+        <!-- Teks Overlay pada Gambar -->
+        <div
+          class="absolute inset-0 flex flex-col justify-center px-6 py-8 bg-black/20"
+        >
+          <h1
+            class="text-white text-[28px] md:text-[32px] font-bold leading-tight mb-4"
+          >
+            Learn a<br />
+            New Skill<br />
+            Everyday,A<br />
+            nytime,<br />
+            and<br />
+            Anywhe<br />
+            re.
+          </h1>
+          <p class="text-white text-[11px] md:text-[12px] leading-relaxed">
+            1000+Courses<br />
+            covering all domains<br />
+            for you<br />
+            to learn and explore<br />
+            new<br />
+            opportunities.Learn<br />
+            from Industry Experts<br />
+            and land your Dream<br />
+            Job.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bagian Kanan (Form) -->
+      <div class="w-full md:w-[55%] pt-2">
+        <!-- Dropdown Bahasa -->
+        <div class="flex justify-end mb-8">
+          <button
+            class="bg-transparent text-gray-700 text-[12px] px-2 py-1 flex items-center gap-1"
+          >
+            <span>English (UK)</span>
+            <svg
+              class="w-3 h-3"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Form Konten -->
+        <form>
+          <!-- Judul dengan Kesalahan Ketik Sesuai Foto -->
+          <h2 class="text-[24px] font-bold text-gray-900 mb-1">
+            Crreate Account
+          </h2>
+          <p class="text-[13px] text-gray-700 mb-6">
+            Already Have An Account?
+            <a href="#" class="text-blue-600 no-underline">Login</a>
+          </p>
+
+          <!-- Input Fields -->
+          <!-- First & Last Name -->
+          <div class="flex gap-4 mb-4">
+            <input
+              type="text"
+              placeholder="First Name"
+              class="w-1/2 bg-gray-50 border-0 border-b border-gray-200 rounded-none py-2 px-0 text-gray-700 placeholder:text-gray-500 focus:outline-none focus:border-blue-500"
+            />
+            <input
+              type="text"
+              placeholder="Last Name"
+              class="w-1/2 bg-gray-50 border-0 border-b border-gray-200 rounded-none py-2 px-0 text-gray-700 placeholder:text-gray-500 focus:outline-none focus:border-blue-500"
+            />
+          </div>
+
+          <!-- Email Address -->
+          <input
+            type="email"
+            placeholder="Email Address"
+            class="w-full bg-gray-50 border-0 border-b border-gray-200 rounded-none py-2 px-0 mb-4 text-gray-700 placeholder:text-gray-500 focus:outline-none focus:border-blue-500"
+          />
+
+          <!-- Password -->
+          <input
+            type="password"
+            placeholder="Password"
+            class="w-full bg-gray-50 border-0 border-b border-gray-200 rounded-none py-2 px-0 mb-4 text-gray-700 placeholder:text-gray-500 focus:outline-none focus:border-blue-500"
+          />
+
+          <!-- Confirm Password -->
+          <input
+            type="password"
+            placeholder="Confirm Password"
+            class="w-full bg-gray-50 border-0 border-b border-gray-200 rounded-none py-2 px-0 mb-6 text-gray-700 placeholder:text-gray-500 focus:outline-none focus:border-blue-500"
+          />
+
+          <!-- Tombol Login -->
+          <button
+            type="submit"
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 rounded-sm mb-6 transition-colors"
+          >
+            Login
+          </button>
+
+          <!-- Social Login -->
+          <div class="flex gap-4">
+            <button
+              type="button"
+              class="flex items-center gap-2 bg-transparent border-0 py-1 text-gray-700 text-[12px] hover:text-gray-900"
+            >
+              <!-- Ganti dengan path logo Google lokal Anda -->
+              <img src="img/search.png" alt="Google Logo" class="w-4 h-4" />
+              <span>Sign In With Google</span>
+            </button>
+            <button
+              type="button"
+              class="flex items-center gap-2 bg-transparent border-0 py-1 text-gray-700 text-[12px] hover:text-gray-900"
+            >
+              <!-- Ganti dengan path logo Apple lokal Anda -->
+              <img src="img/apple-logo.png" alt="Apple Logo" class="w-4 h-4" />
+              <span>Sign In With Apple</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

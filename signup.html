@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Masuk Akun</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+    <!-- Container Utama -->
+    <div
+      class="w-full max-w-md h-[450px] bg-gradient-to-b from-[#0f3443] to-[#34e89e] relative overflow-hidden"
+    >
+      <!-- Ilustrasi Bebek -->
+      <div class="absolute bottom-0 right-0 w-[1000px] h-[700px]">
+        <!-- Perbesar nilai w dan h -->
+        <img
+          src="img/9128aff53fdeafb1a2f913ba1cac45204f0b4479 (1).jpg"
+          alt="Bebek"
+          class="w-full h-full object-contain"
+        />
+      </div>
+
+      <!-- Konten Form -->
+      <div class="absolute inset-0 flex flex-col items-center pt-[50px] px-8">
+        <h2 class="text-white text-[24px] font-medium mb-[40px]">Masuk Akun</h2>
+
+        <form class="w-full max-w-[300px] space-y-[20px]">
+          <!-- Email Field -->
+          <div class="w-full">
+            <label class="block text-white text-[16px] mb-2">Email</label>
+            <input
+              type="email"
+              value="Nama@email.com"
+              class="w-full bg-white border-none py-2 px-3 text-gray-800 focus:outline-none focus:ring-1 focus:ring-white"
+            />
+          </div>
+
+          <!-- Password Field -->
+          <div class="w-full">
+            <label class="block text-white text-[16px] mb-2">Password</label>
+            <input
+              type="password"
+              value="********"
+              class="w-full bg-white border-none py-2 px-3 text-gray-800 focus:outline-none focus:ring-1 focus:ring-white"
+            />
+          </div>
+
+          <!-- Tombol Login (Non-aktif) -->
+          <button
+            type="button"
+            disabled
+            class="w-full bg-gray-400 text-white text-[16px] py-2 border-none cursor-not-allowed"
+          >
+            Login Sekarang
+          </button>
+
+          <!-- Teks Daftar -->
+          <p class="text-white text-[12px] text-center mt-1">
+            Belum Punya Akun?
+            <a href="#" class="text-white underline">Daftar</a>
+          </p>
+
+          <!-- Social Login -->
+          <div class="flex gap-4 justify-center mt-4">
+            <button
+              type="button"
+              class="bg-white text-gray-800 text-[12px] px-3 py-1 rounded flex items-center gap-2"
+            >
+              <!-- Ganti dengan path logo Google lokal Anda -->
+              <img src="img/search.png" alt="Google Logo" class="w-4 h-4" />
+              <span>Log In With Google</span>
+            </button>
+            <button
+              type="button"
+              class="bg-white text-gray-800 text-[12px] px-3 py-1 rounded flex items-center gap-2"
+            >
+              <!-- Ganti dengan path logo Apple lokal Anda -->
+              <img src="img/apple-logo.png" alt="Apple Logo" class="w-4 h-4" />
+              <span>Log In With Apple</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
